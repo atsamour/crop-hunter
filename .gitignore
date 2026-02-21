@@ -1,0 +1,20 @@
+# Environment
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Data
+test_images/
+clean_test/
+*.jpg
+*.jpeg
+*.png
+*.tiff
+*.bmp
+*.gif
+
+# Build/Dist
+build/
+dist/
+*.egg-info
