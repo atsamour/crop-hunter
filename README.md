@@ -48,6 +48,12 @@ python matcher.py ./my_vacation_photos ./mystery_crop.jpg
 ## Note on Performance
 Because SIFT is computationally heavier than ORB, scanning thousands of images might take longer (e.g., 20-30 minutes for 5000 images depending on resolution and CPU). However, the accuracy for "bad quality" thumbnails is significantly higher. The script uses all available CPU cores to speed this up.
 
+## Project Structure
+
+- **`matcher.py`**: The main application script. It scans a folder of images to find one that contains the given thumbnail.
+- **`create_test_data.py`**: A utility script to generate synthetic test data. It creates a random "target" image and a set of "noise" images, then generates a low-quality, pixelated thumbnail from the target to verify the matcher's robustness.
+- **`debug_match.py`**: A diagnostic tool used to analyze why a specific image/thumbnail pair might fail. It compares different algorithms (ORB, SIFT, AKAZE) and outputs match statistics to help tune the system.
+
 ## Tuning
 
 If matches are not found, you can adjust the parameters in `matcher.py`:
